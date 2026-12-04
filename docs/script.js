@@ -5,6 +5,31 @@ const center = "center";
 const board = document.getElementById("bingo-board");
 const newCardButton = document.getElementById("new-card");
 
+function addStamping(square) {
+    let stamped = false;
+
+    square.addEventListener("click", () => {
+        stamped = !stamped;
+
+        if (stamped) {
+            const stamp = document.createElement("img");
+            stamp.src = "seeLogo.png";
+            stamp.classList.add("stamp");
+
+            const rotation = -15 + Math.random() * 30;
+            stamp.style.transform = `rotate(${rotation}deg)`;
+
+            square.appendChild(stamp);
+        } else {
+            const stamp = square.querySelector(".stamp");
+
+            if (stamp) {
+                stamp.remove();
+            }
+        }
+    });
+}
+
 async function createCard() {
     const response = await fetch("SEEBingo.txt");
     const text = await response.text();
@@ -52,37 +77,15 @@ async function createCard() {
                 const image = document.createElement("img");
                 image.src = "FreeSpace.png";
                 image.classList.add("free-space");
-
+            
                 square.appendChild(image);
-
+            
+                addStamping(square);
+            
             } else {
                 square.textContent = card[i][j];
-
-                let stamped = true;
-
-                square.addEventListener("click", () => {
-                    stamped = !stamped;
-
-                    if (stamped) {
-                        const stamp = document.createElement("img");
-                        stamp.src = "seeLogo.png";
-                        stamp.classList.add("stamp");
-
-                        const rotation =
-                            -15 + Math.random() * 30;
-
-                        stamp.style.transform =
-                            `rotate(${rotation}deg)`;
-
-                        square.appendChild(stamp);
-                    } else {
-                        const stamp = square.querySelector(".stamp");
-
-                        if (stamp) {
-                            stamp.remove();
-                        }
-                    }
-                });
+            
+                addStamping(square);
             }
 
             board.appendChild(square);
