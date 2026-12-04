@@ -54,7 +54,7 @@ async function createCard() {
                 image.classList.add("free-space");
 
                 square.appendChild(image);
-                square.disabled = true;
+                
             } else {
                 square.textContent = card[i][j];
 
