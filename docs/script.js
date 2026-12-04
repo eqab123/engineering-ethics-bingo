@@ -15,7 +15,7 @@ async function createCard() {
         .filter(line => line !== "");
 
     if (bingoPrompts.length < 24) {
-        alert("You need at least 24 Bingo prompts!");
+        alert("Looks like there's missing prompts... Eva must be messing with soemthing...");
         return;
     }
 
@@ -54,11 +54,11 @@ async function createCard() {
                 image.classList.add("free-space");
 
                 square.appendChild(image);
-                
+
             } else {
                 square.textContent = card[i][j];
 
-                let stamped = false;
+                let stamped = true;
 
                 square.addEventListener("click", () => {
                     stamped = !stamped;
