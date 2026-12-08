@@ -1,9 +1,9 @@
 Free and informed consent
 AI-human relationship
 Social Media
-Nuclear Energy
+Alternate energy sources
 Black Mirror
-Mangement is disconnected from the engineers
+Management is disconnected from the engineers
 Who draws the line?
 Technology: Toy, Tool, or Tyrant?
 What is progress?
@@ -17,8 +17,8 @@ Grandfather clause
 Gene editing
 There was a clear problem that people just ignored
 Hubris
-Situational Ethics
-Who benifits?
+Situational ethics
+Who benefits?
 Unethically sourced materials
 Unethically sourced labor
 Planned obsolescence
@@ -33,3 +33,7 @@ Someone shares a personal example
 Who should have access to technology?
 Did the engineers listen to the consumers?
 Unethical testing (without informed consent, on animals, etc.)
+Greenwashing
+Not enough testing was done
+Nepotism
+A deadline put pressure to rush a project

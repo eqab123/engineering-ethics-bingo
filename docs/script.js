@@ -1,4 +1,3 @@
-
 const grid = 5;
 const center = "center";
 
